@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FlipTalk Cards: Conversation Starters</title>
+<meta name="description" content="210 question cards for date night, friends, family and work. Flip a card, start a talk. Free starter pack in every theme, works offline.">
+<meta property="og:title" content="FlipTalk Cards: flip a card, start a talk">
+<meta property="og:description" content="210 conversation cards for dates, friends, family and work. Free starter pack in every theme.">
+<meta property="og:image" content="https://orenys7.github.io/fliptalk-legal/img/og.jpg">
+<meta property="og:url" content="https://orenys7.github.io/fliptalk-legal/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6829298585">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#0F2630;--canvas-2:#14333E;--ink:#F3F6F7;--muted:#A9BCC2;
+  --front:#FCFAF7;--front-ink:#1B2B33;
+  --coral:#FF6F61;--yellow:#FFD166;--turq:#4ECDC4;--teal:#38A3A5;
+  --grad:linear-gradient(90deg,var(--coral),var(--yellow),var(--turq));
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--canvas);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* hero */
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;margin-bottom:28px}
+.brand img{width:44px;height:44px;border-radius:12px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.02;font-weight:800;margin:0 0 18px;letter-spacing:-.02em}
+h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:19px;color:var(--muted);margin:0 0 28px;max-width:30em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--grad);color:var(--front-ink);box-shadow:0 10px 30px -10px rgba(255,111,97,.55)}
+.btn.primary:hover{filter:brightness(1.05)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.18);color:var(--muted);cursor:default}
+.btn svg{width:20px;height:20px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:var(--muted);font-size:15px}
+.facts span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--turq);margin-right:8px;vertical-align:middle}
+
+/* phone */
+.phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/19.5;border-radius:44px;background:#071820;padding:10px;box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.06)}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:34px;display:block}
+
+/* deck */
+section{padding:56px 0}
+h2{font-size:clamp(28px,4.5vw,40px);margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 28px}
+.deck{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.deck>div{min-width:0}
+.card{display:block;width:100%;perspective:1200px;cursor:pointer;background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit}
+.card:focus-visible{outline:3px solid var(--yellow);outline-offset:4px;border-radius:22px}
+.inner{position:relative;aspect-ratio:3/4;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.card.flipped .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:22px;padding:20px;display:flex;flex-direction:column;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{background:var(--front);color:var(--front-ink)}
+.back{background:var(--canvas-2);color:var(--ink);transform:rotateY(180deg);border:1.5px solid var(--c)}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.front .tag{color:color-mix(in srgb,var(--c) 75%,#000)}
+.q{margin:auto 0;font-size:19px;font-weight:700;line-height:1.3}
+.back .q{font-weight:500;font-size:17px}
+.tap{font-size:13px;color:#7b8a90;font-weight:500}
+.back .tap{color:var(--muted)}
+.dn{--c:var(--coral)}.fr{--c:var(--yellow)}.fa{--c:var(--turq)}.cw{--c:var(--teal)}
+.age{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--canvas-2);border-radius:20px;padding:24px;border:1px solid rgba(255,255,255,.06)}
+.step b{display:block;font-size:19px;margin:10px 0 6px}
+.step p{margin:0;color:var(--muted);font-size:16px}
+.num{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--front-ink);background:var(--grad)}
+
+/* final */
+.final{text-align:center;background:var(--canvas-2);border-radius:28px;padding:48px 20px;margin:0 0 56px;border:1px solid rgba(255,255,255,.06)}
+.final .ctas{justify-content:center}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:24px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:32px;text-align:left}
+  .phone{width:min(260px,70vw)}
+  .deck{grid-template-columns:repeat(2,1fr)}
+  .how{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .deck{grid-template-columns:1fr;max-width:300px;margin:0 auto}
+  .q{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){.inner{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <div class="brand"><img src="img/logo.png" alt="">FlipTalk Cards</div>
+        <h1>Flip a card,<br><span class="g">start a talk.</span></h1>
+        <p class="lede">210 question cards for date night, friends, family and work. Each card has a question on the front and a hint on the back for when you get stuck.</p>
+        <div class="ctas">
+          <a class="btn primary" href="https://apps.apple.com/app/id6829298585">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.32-3.5zM14.2 6.1c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.3-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.21z"/></svg>
+            Download on the App Store
+          </a>
+          <span class="btn ghost">Google Play: coming soon</span>
+        </div>
+        <div class="facts"><span>Free starter pack in every theme</span><span>Works offline</span><span>No sign-up</span><span>5 languages</span></div>
+      </div>
+      <div class="phone"><img src="img/04_card_front.jpg" alt="FlipTalk app showing a question card"></div>
+    </header>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Try a card. Tap to flip.</h2>
+      <p class="sub">One from each free starter pack, word for word from the app.</p>
+      <div class="deck">
+        <div>
+          <button class="card dn" aria-pressed="false">
+            <div class="inner">
+              <div class="face front"><span class="tag">Date Night</span><p class="q">What's one of my habits that you secretly love?</p><span class="tap">Tap for a hint</span></div>
+              <div class="face back"><span class="tag">Hint</span><p class="q">Think about small daily routines, quirks, or things I do without noticing.</p><span class="tap">Tap to flip back</span></div>
+            </div>
+          </button>
+          <div class="age">Starter pack 16+</div>
+        </div>
+        <div>
+          <button class="card fr" aria-pressed="false">
+            <div class="inner">
+              <div class="face front"><span class="tag">Friends</span><p class="q">What's a hill you're absolutely willing to die on?</p><span class="tap">Tap for a hint</span></div>
+              <div class="face back"><span class="tag">Hint</span><p class="q">A strong, maybe controversial, but ultimately harmless opinion.</p><span class="tap">Tap to flip back</span></div>
+            </div>
+          </button>
+          <div class="age">Starter pack 13+</div>
+        </div>
+        <div>
+          <button class="card fa" aria-pressed="false">
+            <div class="inner">
+              <div class="face front"><span class="tag">Family</span><p class="q">What's a family story you've heard a million times but still love?</p><span class="tap">Tap for a hint</span></div>
+              <div class="face back"><span class="tag">Hint</span><p class="q">A legendary vacation disaster, a childhood story, or a holiday mishap.</p><span class="tap">Tap to flip back</span></div>
+            </div>
+          </button>
+          <div class="age">Starter pack 8+</div>
+        </div>
+        <div>
+          <button class="card cw" aria-pressed="false">
+            <div class="inner">
+              <div class="face front"><span class="tag">Coworkers</span><p class="q">If you had to eat the same lunch every day for a year, what would you choose?</p><span class="tap">Tap for a hint</span></div>
+              <div class="face back"><span class="tag">Hint</span><p class="q">Be specific about the dish and where it's from (or the recipe).</p><span class="tap">Tap to flip back</span></div>
+            </div>
+          </button>
+          <div class="age">Starter pack 18+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="sub">Put the phone in the middle of the table. That's the whole setup.</p>
+      <div class="how">
+        <div class="step"><span class="num">1</span><b>Pick a table</b><p>Date Night, Friends, Family or Coworkers. Each theme has a free starter pack.</p></div>
+        <div class="step"><span class="num">2</span><b>Flip a card</b><p>Read the question out loud and pass the phone around.</p></div>
+        <div class="step"><span class="num">3</span><b>Stuck? Flip again</b><p>The back of every card has a hint or follow-up to keep the conversation going.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="final">
+      <h2>Your next good conversation is one flip away.</h2>
+      <p class="sub">Free to download. Extra packs are optional in-app purchases.</p>
+      <div class="ctas">
+        <a class="btn primary" href="https://apps.apple.com/app/id6829298585">Get FlipTalk Cards</a>
+        <a class="btn ghost" style="cursor:pointer" href="https://www.instagram.com/flip.talk.cards/">@flip.talk.cards</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 FlipTalk Cards</span>
+    <nav><a href="https://www.instagram.com/flip.talk.cards/">Instagram</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('click',function(){
+    var f=c.classList.toggle('flipped');
+    c.setAttribute('aria-pressed',f?'true':'false');
+  });
+});
+</script>
+</body>
+</html>
